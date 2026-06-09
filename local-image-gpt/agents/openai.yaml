@@ -1,0 +1,4 @@
+interface:
+  display_name: "Local Image GPT"
+  short_description: "Local GPT Image API generation."
+  default_prompt: "Use $local-image-gpt to generate an image locally and save it into this project."

@@ -1,0 +1,6 @@
+local-image-gpt.json
+.codex/
+output/
+*.zip
+__pycache__/
+*.pyc
